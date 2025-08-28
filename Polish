@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machine Polishing Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #c40000;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.2rem;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #c40000;
+      margin-top: 0;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "✔ ";
+      color: #c40000;
+      font-weight: bold;
+    }
+    .pricing, .extras {
+      margin-top: 20px;
+    }
+    .pricing p, .extras p {
+      margin: 6px 0;
+      font-size: 1.1rem;
+    }
+    .contact {
+      text-align: center;
+      padding: 20px;
+    }
+    .contact p {
+      font-size: 1.2rem;
+      margin: 10px 0;
+    }
+    footer {
+      background: #c40000;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    img.before-after {
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Machine Polishing Service</h1>
+    <p>Bring Your Paint Back to Life!</p>
+  </header>
+
+  <section>
+    <h2>Why Choose Us?</h2>
+    <ul>
+      <li>Removes Light Scratches & Swirl Marks</li>
+      <li>Restores Gloss & Deep Shine</li>
+      <li>Protects Paint with Wax/Sealant</li>
+    </ul>
+    <img src="before-after.jpg" alt="Before and After Polishing" class="before-after">
+  </section>
+
+  <section class="pricing">
+    <h2>Pricing (Intro Offer)</h2>
+    <p>Small Cars – from <strong>£40</strong></p>
+    <p>Medium Cars – from <strong>£50</strong></p>
+    <p>Large Cars / SUVs – from <strong>£60</strong></p>
+  </section>
+
+  <section class="extras">
+    <h2>Extras Available</h2>
+    <p>Glass Polish – £10</p>
+    <p>Headlight Restoration – £20</p>
+    <p>Quick Interior Clean – £15</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Call/Text: <strong>07xxx xxx xxx</strong></p>
+    <p>💬 WhatsApp: <strong>07xxx xxx xxx</strong></p>
+    <p>📷 Instagram: <strong>@YourPage</strong></p>
+    <p>💳 Cash / Bank / PayPal Accepted</p>
+  </section>
+
+  <footer>
+    <p>Local, Friendly & Affordable Service</p>
+  </footer>
+</body>
+</html>
